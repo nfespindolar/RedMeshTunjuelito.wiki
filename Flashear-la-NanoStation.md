@@ -39,8 +39,30 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 
 4. Copiar el archivo openwrt.bin:
 
-   Descargamos la imagen del repositorio (LINK). Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: Ingresamos por medio del comando `$ cd /home/user/NanoStation`
+   Descargamos la imagen del repositorio (LINK). Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: ingresamos a dicha carpeta por medio del comando `$ cd /home/user/NanoStation`
 
-```
-echo -e "binary\nrexmt 1\ntimeout 60\ntrace\nput openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin flash_update\n" | tftp 192.168.1.20
-```
+   Por último, se copia el archivo .bin a la NanoStation con el comando `echo`, que se encarga de ubicar un String (un texto) en la dirección de interés: 192.168.1.20.
+
+    ```
+    echo -e "binary\nrexmt 1\ntimeout 60\ntrace\nput openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin flash_update\n" | tftp 192.168.1.20
+    ```
+
+    La salida de este comando muestra que se envían muchos paquetes de cierto tamaño a la NanoStation y 
+    que son recibidos:
+
+    ```
+    sent DATA <block=6272, 512 bytes>
+    received ACK <block=6272>
+    sent DATA <block=6273, 412 bytes>
+    received ACK <block=6273>
+    tftp>
+    ```
+
+    Una vez recibido el .bin completo, la NanoStation procede a reiniciar. Es recomendable desconectar el 
+    cable LAN que va conectado al computador. 
+
+5. Acceder al OpenWrt instalado:
+
+    La imagen instalada asigna la ip `192.168.1.1` a la antena. Ingresamos el comando `$ sudo ssh root@192.168.1.1` para poder ingresar comandos, ver la versión de OpenWrt y hacer configuraciones específicas de batman-adv.
+
+
