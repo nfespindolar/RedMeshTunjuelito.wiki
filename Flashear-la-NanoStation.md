@@ -21,15 +21,19 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 
     Esto debe arrojar una salida similar a la siguiente (no importa si los tiempos no son los mismos):
 
-    `$ ping 192.168.1.20 -c 3
+    ```
+    $ ping 192.168.1.20 -c 3
     PING 192.168.1.20 (192.168.1.20) 56(84) bytes of data.
     64 bytes from 192.168.1.20: icmp_seq=1 ttl=64 time=0.027 ms
     64 bytes from 192.168.1.20: icmp_seq=2 ttl=64 time=0.021 ms
-    64 bytes from 192.168.1.20: icmp_seq=3 ttl=64 time=0.023 ms`
+    64 bytes from 192.168.1.20: icmp_seq=3 ttl=64 time=0.023 ms
+    ```
 
-    `--- 192.168.0.8 ping statistics ---
+    ```
+    --- 192.168.0.8 ping statistics ---
     3 packets transmitted, 3 received, 0% packet loss, time 1999ms
-    rtt min/avg/max/mdev = 0.021/0.023/0.027/0.006 ms`
+    rtt min/avg/max/mdev = 0.021/0.023/0.027/0.006 ms
+    ```
 
     Si no obtenemos respuesta, es posible que hayamos tardado mucho tiempo entre la entrada en el modo de flasheo y el intento de ping. 
 
