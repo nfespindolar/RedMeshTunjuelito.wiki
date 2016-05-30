@@ -39,4 +39,8 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 
 4. Copiar el archivo openwrt.bin:
 
-   Descargamos la imagen del repositorio (LINK). 
+   Descargamos la imagen del repositorio (LINK). Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: Ingresamos por medio del comando `$ cd /home/user/NanoStation`
+
+```
+echo -e "binary\nrexmt 1\ntimeout 60\ntrace\nput openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin flash_update\n" | tftp 192.168.1.20
+```
