@@ -13,8 +13,10 @@ El término _flashear_ se refiere a instalar una imagen de un sistema operativo 
 2. Asignar una ip a nuestro computador:
 
     La NanoStation siempre va a tener la ip `192.168.1.20` por defecto después de entrar al modo de flasheo. Para comunicarse con es necesario tener una ip en la misma red de la antena, para esto ingresamos el siguiente comando en la terminal:
-`$ sudo ifconfig eth0 192.168.1.99`
-El número final puede ser cualquiera de nuestra preferencia, lo importante es la sección 192.168.1.XX
+
+    `$ sudo ifconfig eth0 192.168.1.99`
+
+    El número final puede ser cualquiera de nuestra preferencia, lo importante es la sección 192.168.1.XX
 
 3. Probar que la conexión funciona:
 `$ ping 192.168.1.20`
@@ -40,7 +42,9 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 4. Copiar el archivo openwrt.bin:
 
    Descargamos la imagen del repositorio ([openwrt.bin]
-(https://github.com/nfespindolar/RedMeshTunjuelito/raw/master/openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin)). Es importante mantener el nombre del archivo tal y como está: `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin` para evitar hacer cambios en comandos siguientes. Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: ingresamos a dicha carpeta por medio del comando `$ cd /home/user/NanoStation`
+(https://github.com/nfespindolar/RedMeshTunjuelito/raw/master/openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin)). Es importante mantener el nombre del archivo tal y como está: `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin` para evitar hacer cambios en comandos siguientes. Ubicamos el .bin en un directorio de fácil acceso e ingresamos a dicha carpeta por medio del comando:
+
+    `$ cd /home/user/NanoStation`
 
    Por último, se copia el archivo .bin a la NanoStation con el comando `echo`, que se encarga de ubicar un String (un texto) en la dirección de interés: 192.168.1.20.
 
@@ -60,7 +64,7 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
     ```
 
     Una vez recibido el .bin completo, la NanoStation procede a reiniciar. Es recomendable desconectar el 
-    cable LAN que va conectado al computador. 
+    cable LAN que va al computador y volverlo a conectar para reiniciar la conexión. 
 
 5. Acceder al OpenWrt instalado:
 
