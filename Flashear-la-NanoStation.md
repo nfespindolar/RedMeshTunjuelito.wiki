@@ -68,7 +68,7 @@ El término _flashear_ se refiere a instalar una imagen de un sistema operativo 
 
 5. Acceder al OpenWrt instalado:
 
-    La imagen instalada asigna la ip `192.168.1.1` a la antena. Ingresamos el comando `$ sudo ssh root@192.168.1.1` para poder ingresar comandos, ver la versión de OpenWrt y hacer configuraciones específicas de batman-adv.
+    La imagen instalada asigna la ip `192.168.1.1` a la antena. Ingresamos la instrucción: `$ sudo ssh root@192.168.1.1` para poder ingresar comandos en la terminal de la Nano, ver la versión de OpenWrt y hacer configuraciones específicas de batman-adv.
 
     ![](https://github.com/nfespindolar/RedMeshTunjuelito/blob/master/batctl.png)
 
