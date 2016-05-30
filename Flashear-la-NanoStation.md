@@ -72,6 +72,6 @@ El término _flashear_ se refiere a instalar una imagen de un sistema operativo 
 
     ![](https://github.com/nfespindolar/RedMeshTunjuelito/blob/master/batctl.png)
 
-    El comando batclt -v se usa para comprobar que el módulo batman-adv esté instalado en la NanoStation.
+    El comando `# batclt -v` se usa para comprobar que el módulo batman-adv esté instalado en la NanoStation.
     
 Con esto está todo listo para configurar la antena por primera y única vez.
