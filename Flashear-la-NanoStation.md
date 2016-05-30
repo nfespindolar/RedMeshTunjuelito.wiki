@@ -39,7 +39,8 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 
 4. Copiar el archivo openwrt.bin:
 
-   Descargamos la imagen del repositorio ([openwrt.bin](https://github.com/nfespindolar/RedMeshTunjuelito/openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin)). Es importante mantener el nombre del archivo tal y como está: `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin` para evitar hacer cambios en comandos siguientes. Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: ingresamos a dicha carpeta por medio del comando `$ cd /home/user/NanoStation`
+   Descargamos la imagen del repositorio ([openwrt.bin]
+(https://raw.githubusercontent.com/downloads/nfespindolar/RedMeshTunjuelito/master/openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin)). Es importante mantener el nombre del archivo tal y como está: `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin` para evitar hacer cambios en comandos siguientes. Ubicamos el .bin en un directorio de fácil acceso, por ejemplo: ingresamos a dicha carpeta por medio del comando `$ cd /home/user/NanoStation`
 
    Por último, se copia el archivo .bin a la NanoStation con el comando `echo`, que se encarga de ubicar un String (un texto) en la dirección de interés: 192.168.1.20.
 
