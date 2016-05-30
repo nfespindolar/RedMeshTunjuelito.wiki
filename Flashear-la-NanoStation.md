@@ -65,4 +65,8 @@ El número final puede ser cualquiera de nuestra preferencia, lo importante es l
 
     La imagen instalada asigna la ip `192.168.1.1` a la antena. Ingresamos el comando `$ sudo ssh root@192.168.1.1` para poder ingresar comandos, ver la versión de OpenWrt y hacer configuraciones específicas de batman-adv.
 
+    ![](https://github.com/nfespindolar/RedMeshTunjuelito/blob/master/batctl.png)
 
+    El comando batclt -v se usa para comprobar que el módulo batman-adv esté instalado en la NanoStation.
+    
+Con esto está todo listo para configurar la antena por primera y única vez.
