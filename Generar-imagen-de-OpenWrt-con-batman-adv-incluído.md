@@ -46,7 +46,7 @@ Sin embargo, la idea es contar con batman-adv en las NanoStation, las cuales no 
        Network Support ---> 
           kmod-batman-adv
     ```
-    ![](RedMeshTunjuelito/batman-module.png)
+    ![](https://raw.githubusercontent.com/nfespindolar/RedMeshTunjuelito/master/batman-module.png)
 
 5. Seleccionar Target para ahorrar tiempo en la generación de imágenes: En la interfaz de `menuconfig` se pueden escoger ciertas características del sistema al cual se le va a instalar OpenWrt. Esto nos ahorra bastantes horas de compilación para numerosos dispositivos. 
 
@@ -55,59 +55,77 @@ Sin embargo, la idea es contar con batman-adv en las NanoStation, las cuales no 
        (X) Atheros AR7xxx/AR9xxx
     ```
 
-    ![](RedMeshTunjuelito/target-system.png)
+    ![](https://raw.githubusercontent.com/nfespindolar/RedMeshTunjuelito/master/target-system.png)
 
     ```
     Target Profile ---> 
        (X) Ubiquiti Products
     ```
 
-    ![](RedMeshTunjuelito/target-profile.png)
+    ![](https://raw.githubusercontent.com/nfespindolar/RedMeshTunjuelito/master/target-profile.png)
 
-Limpiar e iniciar la compilación
-fernando@fernando-Satellite-L505:~/openwrt$ make clean
+6. Limpiar e iniciar la compilación
+    `~/openwrt$ make clean`
 
-(Puede tardar varias horas)
-fernando@fernando-Satellite-L505:~/openwrt$ sudo make -j1 V=s
+    (Puede tardar varias horas)
 
-Una vez finalice el proceso del make, se busca la imagen generada en la carpeta 
+    `~/openwrt$ sudo make -j1 V=s`
 
-fernando@fernando-Satellite-L505:~/openwrt/bin/ar71xx$ ls | grep ubnt-nano
-openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin
-openwrt-ar71xx-generic-ubnt-nano-m-squashfs-sysupgrade.bin
-openwrt-ar71xx-generic-ubnt-nano-m-xw-squashfs-factory.bin
-openwrt-ar71xx-generic-ubnt-nano-m-xw-squashfs-sysupgrade.bin
+    Una vez finalice el proceso del make, se busca la imagen generada en la carpeta `~/openwrt/bin/ar71xx`
 
-En el caso de la NanoStation Loco M2 se escoge el archivo
-openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin
+    `~/openwrt/bin/ar71xx$ ls | grep ubnt-nano`
 
-Se instala la nueva imagen con el procedimiento descrito anteriormente en la línea 7
+    ```
+    openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin
+    openwrt-ar71xx-generic-ubnt-nano-m-squashfs-sysupgrade.bin
+    openwrt-ar71xx-generic-ubnt-nano-m-xw-squashfs-factory.bin
+    openwrt-ar71xx-generic-ubnt-nano-m-xw-squashfs-sysupgrade.bin
+    ```
 
-Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password
-sudo ssh root@192.168.1.1
+    En el caso de la NanoStation Loco M2 se escoge el archivo
 
-Es importante activar la opción de wireless para poder acceder através de la red OpenWrt
-# uci set wireless.@wifi-device[0].disabled=0
-# uci commit wireless
-# wifi
+    `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin`
 
-Cuando aparecen errores al intentar acceder por medio de ssh 
+    Se instala la nueva imagen con el procedimiento descrito [para flashear la NanoStation](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Flashear-la-NanoStation).
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@ WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED! @
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
-Someone could be eavesdropping on you right now (man-in-the-middle attack)!
-It is also possible that the RSA host key has just been changed.
-The fingerprint for the RSA key sent by the remote host is
+    Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password
 
-La solución a este error es remover las claves para la ip a la que se está intentando acceder
-Por ejemplo para la ip 192.168.1.10
-$ ssh-keygen -R 192.168.1.10
+    `$ sudo ssh root@192.168.1.1`
 
-Referencias
+    Es importante activar la opción de wireless en la terminal de la NanoStation para poder acceder através de la red OpenWrt
 
-Wiki para instalar batman en openwrt
-http://wiki.reseaulibre.ca/guides/openwrt+batman/
+    ```
+    # uci set wireless.@wifi-device[0].disabled=0
+    # uci commit wireless
+    # wifi
+    ```
 
-Generar Imagen de OpenWrt con batman-adv incluido (basado en http://www.open-mesh.org/projects/batman-adv/wiki/Building-with-openwrt)
+    A veces aparecen errores al intentar acceder por medio de ssh 
+
+    ```
+    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+    @ WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED! @
+    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+    IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
+    Someone could be eavesdropping on you right now (man-in-the-middle attack)!
+    It is also possible that the RSA host key has just been changed.
+    The fingerprint for the RSA key sent by the remote host is
+    ```
+
+    La solución a este error es remover las claves para la ip a la que se está intentando acceder
+
+    Por ejemplo para la ip 192.168.1.10
+
+    `$ ssh-keygen -R 192.168.1.10`
+
+### Referencias
+___
+
+
+* Wiki para instalar batman en openwrt
+
+    http://wiki.reseaulibre.ca/guides/openwrt+batman/
+
+* Generar Imagen de OpenWrt con batman-adv incluido
+
+    http://www.open-mesh.org/projects/batman-adv/wiki/Building-with-openwrt
