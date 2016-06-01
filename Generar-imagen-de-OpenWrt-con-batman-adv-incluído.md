@@ -46,6 +46,23 @@ Sin embargo, la idea es contar con batman-adv en las NanoStation, las cuales no 
        Network Support ---> 
           kmod-batman-adv
     ```
+    ![](RedMeshTunjuelito/batman-module.png)
+
+5. Seleccionar Target para ahorrar tiempo en la generación de imágenes: En la interfaz de `menuconfig` se pueden escoger ciertas características del sistema al cual se le va a instalar OpenWrt. Esto nos ahorra bastantes horas de compilación para numerosos dispositivos. 
+
+    ```
+    Target System ---> 
+       (X) Atheros AR7xxx/AR9xxx
+    ```
+
+    ![](RedMeshTunjuelito/target-system.png)
+
+    ```
+    Target Profile ---> 
+       (X) Ubiquiti Products
+    ```
+
+    ![](RedMeshTunjuelito/target-profile.png)
 
 Limpiar e iniciar la compilación
 fernando@fernando-Satellite-L505:~/openwrt$ make clean
