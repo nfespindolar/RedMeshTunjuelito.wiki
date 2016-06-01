@@ -1,3 +1,9 @@
 ###¡Bienvenidos a la wiki de Red Mesh Tunjuelito!
 
-En esta wiki se documentan los principales procedimientos para hacer funcionar esta Red Mesh en la ciudad de Bogotá. También se encuentran los archivos complementarios que se utilizaron en algún momento de la instalación. 
+***
+
+
+En esta wiki se documentan los principales procedimientos para hacer implentar esta Red Mesh en la ciudad de Bogotá. También se encuentran los archivos complementarios que se utilizaron en algún momento de la instalación. 
+
+* [Flashear la NanoStation](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Flashear-la-NanoStation)
+* [Generar imagen de OpenWrt con batman adv incluído](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Generar-imagen-de-OpenWrt-con-batman-adv-inclu%C3%ADdo)
