@@ -11,7 +11,7 @@ $ sudo modprobe batman-adv
 $ sudo batctl -v
 ```
 
-Sin embargo, la idea es contar con batman-adv en las NanoStation, las cuales no están pensadas para estar conectadas a internet. Para superar esta barrera se optó por generar una imagen de OpenWrt con todas las herramientas (programas) que se llegaran a necesitar en algún momento de la implementación. El siguiente procedimiento muestra cómo elegir los módulos, configurar OpenWrt y finalmente generar una imagen adecuada para el hardware de interés (NanoStation Loco M2).
+Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no están pensadas para estar conectadas a internet. Para superar esta barrera se optó por generar una imagen de OpenWrt con todas las herramientas (programas) que se llegaran a necesitar en algún momento de la implementación. El siguiente procedimiento muestra cómo elegir los módulos, configurar OpenWrt y finalmente generar una imagen adecuada para el hardware de interés (NanoStation Loco M2).
 
 1. Descargar el repositorio de openwrt:
 
