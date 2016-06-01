@@ -17,19 +17,19 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
 
     `~$ sudo git clone git://git.openwrt.org/openwrt.git`
 
-    Si el directorio de OpenWrt se guadó en home, ingresar a la carpeta
+    Si el directorio de OpenWrt se guardó en home, ingresar a la carpeta
 
-    `fernando@fernando-Satellite-L505:~$ cd openwrt`
+    `~$ cd openwrt`
 
-2. Modificar los permisos para evitar inconvenientes con algunos paquetes, evitar usar sudo en los próximos comandos
+2. Modificar los permisos para evitar inconvenientes con algunos paquetes, evitar usar `sudo` en los próximos comandos:
 
     `~/openwrt$ sudo chmod -R 777 *`
 
-    Para mirar las opciones de configuración y paquetes
+    Para mirar las opciones de configuración y paquetes:
 
     `~/openwrt$ make menuconfig`
 
-3. Agregar el paquete de batman-adv para poder ser seleccionado en el menú de menuconfig
+3. Agregar el paquete de batman-adv para poder ser seleccionado en el menú de menuconfig:
 
     ```
     ~/openwrt$ ./scripts/feeds update
@@ -37,7 +37,7 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
     ~/openwrt$ ./scripts/feeds install batctl
     ```
 
-4. Ingresar al menú de selección y buscar el nuevo paquete en la secuencia indicada
+4. Ingresar al menú de selección y buscar el nuevo paquete en la secuencia indicada:
 
     `~/openwrt$ sudo make menuconfig`
 
@@ -48,7 +48,7 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
     ```
     ![](https://raw.githubusercontent.com/nfespindolar/RedMeshTunjuelito/master/batman-module.png)
 
-5. Seleccionar Target para ahorrar tiempo en la generación de imágenes: En la interfaz de `menuconfig` se pueden escoger ciertas características del sistema al cual se le va a instalar OpenWrt. Esto nos ahorra bastantes horas de compilación para numerosos dispositivos. 
+5. Seleccionar Target para ahorrar tiempo en la generación de imágenes: En la interfaz de `menuconfig` se pueden escoger ciertas características del sistema al cual se le va a instalar OpenWrt. Esto nos ahorra bastantes horas de compilación para numerosos dispositivos, dado que por defecto están seleccionadas todas las arquitecturas. 
 
     ```
     Target System ---> 
@@ -64,7 +64,8 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
 
     ![](https://raw.githubusercontent.com/nfespindolar/RedMeshTunjuelito/master/target-profile.png)
 
-6. Limpiar e iniciar la compilación
+6. Limpiar e iniciar la compilación:
+
     `~/openwrt$ make clean`
 
     (Puede tardar varias horas)
@@ -82,17 +83,17 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
     openwrt-ar71xx-generic-ubnt-nano-m-xw-squashfs-sysupgrade.bin
     ```
 
-    En el caso de la NanoStation Loco M2 se escoge el archivo
+    En el caso de la NanoStation Loco M2 se escoge el archivo:
 
     `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin`
 
 7. Se instala la nueva imagen con el procedimiento descrito [para flashear la NanoStation](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Flashear-la-NanoStation).
 
-8. Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password
+8. Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password:
 
     `$ sudo ssh root@192.168.1.1`
 
-    Es importante activar la opción de wireless en la terminal de la NanoStation para poder acceder através de la red OpenWrt
+    Es importante activar la opción de wireless en la terminal de la NanoStation para poder acceder através de la red OpenWrt:
 
     ```
     # uci set wireless.@wifi-device[0].disabled=0
@@ -100,7 +101,7 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
     # wifi
     ```
 
-    A veces aparecen errores al intentar acceder por medio de ssh 
+    A veces aparecen errores al intentar acceder por medio de ssh:
 
     ```
     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -114,7 +115,7 @@ Sin embargo, la idea es contar con batman-adv en las NanoStations, las cuales no
 
     La solución a este error es remover las claves para la ip a la que se está intentando acceder
 
-    Por ejemplo para la ip 192.168.1.10
+    Por ejemplo para la ip 192.168.1.10 :
 
     `$ ssh-keygen -R 192.168.1.10`
 
