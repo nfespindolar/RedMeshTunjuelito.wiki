@@ -1,4 +1,4 @@
-Para implementar una Red Mesh es necesario contar con el Software adecuado. B.A.T.M.A.N. es un protocolo de enrutamiento versátil muy utilizado para trabajar con redes en malla. Para instalar el módulo en Ubuntu (distribución de Linux) solo es necesario ingresar el siguiente comando en la terminal:
+Para implementar una Red Mesh es necesario contar con el software adecuado. B.A.T.M.A.N. es un protocolo de enrutamiento versátil muy utilizado para trabajar con redes en malla. Para instalar el módulo en Ubuntu (distribución de Linux) solo es necesario ingresar el siguiente comando en la terminal:
 
 ```
 $ sudo apt-get install batctl bridge-utils
