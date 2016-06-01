@@ -86,9 +86,9 @@ Sin embargo, la idea es contar con batman-adv en las NanoStation, las cuales no 
 
     `openwrt-ar71xx-generic-ubnt-nano-m-squashfs-factory.bin`
 
-    Se instala la nueva imagen con el procedimiento descrito [para flashear la NanoStation](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Flashear-la-NanoStation).
+7. Se instala la nueva imagen con el procedimiento descrito [para flashear la NanoStation](https://github.com/nfespindolar/RedMeshTunjuelito/wiki/Flashear-la-NanoStation).
 
-    Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password
+8. Para ingresar a openwrt solo es necesario usar ssh, por ahora no hay ningún password
 
     `$ sudo ssh root@192.168.1.1`
 
